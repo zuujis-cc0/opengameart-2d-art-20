@@ -1,0 +1,40 @@
+Title:
+    OGA Summer Game Jam Banner [2019]
+
+Author:
+    looneybits
+
+Collaborators:
+    chasersgaming, VinnNo.0, Baŝto, withthelove, mold, Xom Adept, Spring
+
+URL:
+    https://opengameart.org/content/oga-summer-game-jam-banner-2019
+
+License(s):
+    * CC0 ( http://creativecommons.org/publicdomain/zero/1.0/legalcode )
+
+File(s):
+    * banner_proposal_upload.svg
+    * banner_splash_variant.svg
+    * banner_splash_variant_02.svg
+    * banner_splash_gb.png
+    * banner_splash_gb_blink.png
+    * Beach_banners.zip
+    * OGA Jam 3 Blank Certificates and Rosettes.zip
+
+----------------------------------------
+
+Title:
+    8 Bit Tetris
+
+Author:
+    darkagent
+
+URL:
+    https://opengameart.org/content/8-bit-tetris
+
+License(s):
+    * CC-BY 3.0 ( http://creativecommons.org/licenses/by/3.0/legalcode )
+
+File(s):
+    * 8 Bit Tetris.zip
